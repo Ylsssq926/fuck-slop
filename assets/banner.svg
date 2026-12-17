@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="380" viewBox="0 0 1280 380" role="img" aria-label="FUCK SLOP — 去你妈的 AI 文案">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0b0e"/>
+      <stop offset="1" stop-color="#17171d"/>
+    </linearGradient>
+    <linearGradient id="hot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff3b5c"/>
+      <stop offset="1" stop-color="#ff8a3d"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="380" fill="url(#bg)"/>
+  <rect width="1280" height="380" fill="url(#grid)"/>
+  <rect x="0" y="0" width="1280" height="6" fill="url(#hot)"/>
+
+  <text x="80" y="176" font-family="Impact, 'Arial Black', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="124" font-weight="900" letter-spacing="4" fill="#f5f5f7">FUCK <tspan fill="#ff3b5c">SLOP</tspan></text>
+
+  <rect x="84" y="206" width="620" height="8" rx="4" fill="url(#hot)"/>
+
+  <text x="84" y="278" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="34" font-weight="700" fill="#d7d7de">去你妈的 AI 文案 · 把废话连根拔了</text>
+
+  <text x="84" y="326" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#8a8a96">Agent Skill · 六个症状 · 四条铁律 · 零容忍套话</text>
+
+  <g transform="translate(1010,110)" fill="none" stroke="#ff3b5c" stroke-width="6" stroke-linecap="round">
+    <circle cx="90" cy="80" r="74" stroke-opacity="0.9"/>
+    <path d="M42 32 L138 128 M138 32 L42 128" stroke-width="10"/>
+  </g>
+</svg>
